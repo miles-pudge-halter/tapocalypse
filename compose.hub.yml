@@ -62,7 +62,7 @@ services:
       # Deliberately no OAUTH2_PROXY_SKIP_AUTH_ROUTES: the upload routes are split off in nginx.
 
   nginx:
-    image: nginx:1.30-alpine@sha256:ed84151ed2d47ef93c0939eb9b9754c6990db6092cd2081e11988a47a83d47ea
+    image: nginx:1.31-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
     restart: unless-stopped
     depends_on:
       - hub
